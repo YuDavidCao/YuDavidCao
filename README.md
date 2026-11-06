@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm David Cao, @UVA</h1>
 
-- 🌱 I’m currently learning **Stripe && Swift**
+- 🌱 I’m currently learning **Stripe & Swift & Agentic Development**
 
 - 💬 Ask me about **Flutter & Dart & Python & React**
 
